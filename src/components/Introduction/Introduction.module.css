@@ -9,6 +9,8 @@
 .introduction__image {
   width: 75%;
   object-fit: contain;
+  border-radius: var(--radius-card);
+  box-shadow: 0 0 10px gray;
 }
 
 .introduction__name {
@@ -31,26 +33,6 @@
   overflow: hidden;
   border-right: 2px solid orange;
   animation: highlight 5s steps(29, start) infinite, blink 0.5s ease-in-out infinite;
-}
-
-@keyframes blink {
-  0% {
-    border-color: orange;
-  }
-
-  100% {
-    border-color: transparent;
-  }
-}
-
-@keyframes highlight {
-  0% {
-    width: 0;
-  }
-
-  100% {
-    width: 100%;
-  }
 }
 
 .introduction__article {
@@ -107,5 +89,25 @@
   .introduction__content {
     flex: 1;
     min-width: 0;
+  }
+}
+
+@keyframes blink {
+  0% {
+    border-color: orange;
+  }
+
+  100% {
+    border-color: transparent;
+  }
+}
+
+@keyframes highlight {
+  0% {
+    width: 0;
+  }
+
+  100% {
+    width: 100%;
   }
 }
