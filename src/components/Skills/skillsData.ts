@@ -164,6 +164,11 @@ export const skills: SkillCategory[] = [
     header: "DevOps",
     tech: [
       {
+        name: "Vercel",
+        icon: "https://vercel.com/favicon.ico",
+        href: "https://vercel.com/",
+      },
+      {
         name: "GitLab CI/CD",
         icon: "https://gitlab.com/favicon.ico",
         href: "https://docs.gitlab.com/ee/ci/",
