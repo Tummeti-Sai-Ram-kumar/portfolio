@@ -1,0 +1,101 @@
+.contact {
+  width: var(--layout-section-width);
+  margin: var(--layout-section-margin) auto;
+}
+
+.contact__title {
+  margin-bottom: var(--space-after-section-title);
+  font-size: var(--font-section-title);
+  font-weight: 600;
+  text-align: center;
+}
+
+.contact__container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--gap-grid);
+}
+
+.contact__content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: var(--space-card);
+  border-radius: var(--radius-card);
+  box-shadow: 0 0 10px gray;
+}
+
+.contact__contentTitle {
+  font-size: var(--font-subsection-title);
+  text-align: start;
+  color: orange;
+  padding-bottom: 10px;
+}
+
+.contact__content > p:not(.contact__contentTitle) {
+  font-size: var(--font-body);
+  overflow-wrap: break-word;
+}
+
+.contact__quickLinks {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+}
+
+.contact__quickLink {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px gray;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.contact__quickLink:hover {
+  border: 2px solid orange;
+}
+
+.contact__quickLink--twitter:hover {
+  background: #1da1f2;
+}
+
+.contact__quickLink--linkedin:hover {
+  background: #0077b5;
+}
+
+.contact__quickLink--github:hover {
+  background: grey;
+}
+
+.contact__quickLink--gmail:hover {
+  background: #d14836;
+}
+
+.contact__quickLink .contact__icon {
+  fill: var(--text-color);
+  transition: transform 1s ease-in-out;
+}
+
+.contact__quickLink:hover .contact__icon {
+  transform: rotateY(360deg);
+}
+
+@media (max-width: 1023px) {
+  .contact__container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-grid);
+  }
+
+  .contact__contentTitle {
+    padding-bottom: 8px;
+  }
+
+  .contact__quickLink {
+    width: 40px;
+    height: 40px;
+  }
+}

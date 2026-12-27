@@ -1,0 +1,55 @@
+.mileStones {
+  width: var(--layout-section-width);
+  margin: var(--layout-section-margin) auto;
+}
+
+.mileStones__title {
+  margin-bottom: var(--space-after-section-title);
+  font-size: var(--font-section-title);
+  font-weight: 600;
+  text-align: center;
+}
+
+.mileStones__container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-gap: var(--gap-grid);
+}
+
+.mileStones__article {
+  box-shadow: 0 0 10px gray;
+  border-radius: var(--radius-card);
+  padding: var(--space-card);
+}
+
+.mileStones__articleTitle {
+  font-size: var(--font-subsection-title);
+  text-align: center;
+  align-content: center;
+  color: orange;
+  padding-bottom: 10px;
+}
+
+.mileStones__articleItem {
+  text-align: center;
+  list-style: none;
+  padding: 10px;
+  font-size: var(--font-body);
+}
+
+@media (max-width: 1023px) {
+  .mileStones__container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-grid);
+  }
+
+  .mileStones__articleTitle::before,
+  .mileStones__articleTitle::after {
+    height: 16px;
+  }
+
+  .mileStones__articleItem {
+    padding: 8px 0;
+  }
+}

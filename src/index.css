@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+html {
+  --layout-section-width: 90%;
+  --layout-section-margin: 40px;
+  --font-section-title: 24px;
+  --font-subsection-title: 20px;
+  --font-body: 16px;
+  --font-meta: 14px;
+  --space-card: 20px;
+  --radius-card: 20px;
+  --space-after-section-title: 20px;
+  --gap-grid: 40px;
+}
+
+body {
+  position: relative;
+  font-family: "Poppins", sans-serif;
+  font-size: var(--font-body);
+  line-height: 1.5;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+html[data-theme="dark"] {
+  --background-color: #202124;
+  --text-color: #e8eaed;
+  --header-bg: orange;
+}
+
+html[data-theme="light"] {
+  --background-color: white;
+  --text-color: black;
+  --header-bg: orange;
+}
+
+@media (max-width: 1023px) {
+  html {
+    --layout-section-margin: 20px;
+    --font-section-title: 18px;
+    --font-subsection-title: 16px;
+    --font-body: 14px;
+    --font-meta: 14px;
+    --space-card: 16px;
+    --space-after-section-title: 16px;
+    --gap-grid: 20px;
+  }
+}

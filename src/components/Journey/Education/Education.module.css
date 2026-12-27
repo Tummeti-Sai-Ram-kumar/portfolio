@@ -1,0 +1,46 @@
+.education {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.education__title {
+  font-size: var(--font-subsection-title);
+  text-align: start;
+  align-content: center;
+  color: orange;
+}
+
+.education__card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: var(--space-card);
+  border-radius: var(--radius-card);
+  box-shadow: 0 0 10px gray;
+}
+
+.education__institution {
+  margin: 0;
+  font-size: var(--font-body);
+  font-weight: 600;
+}
+
+.education__place {
+  margin: 0;
+  font-size: var(--font-meta);
+  font-weight: 600;
+  color: gray;
+}
+
+.education__degree {
+  margin: 0;
+  font-size: var(--font-body);
+}
+
+.education__period {
+  margin: 0;
+  font-size: var(--font-meta);
+  color: gray;
+}

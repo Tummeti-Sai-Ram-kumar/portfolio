@@ -1,0 +1,85 @@
+.experience {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.experience__title {
+  font-size: var(--font-subsection-title);
+  text-align: start;
+  align-content: center;
+  color: orange;
+}
+
+.experience__employer {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-card);
+  margin-bottom: var(--space-card);
+  border-radius: var(--radius-card);
+  box-shadow: 0 0 10px gray;
+}
+
+.experience__employer:last-child {
+  margin-bottom: 0;
+}
+
+.experience__header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding-bottom: 10px;
+  border-bottom: 1px solid gray;
+}
+
+.experience__logo {
+  width: 60px;
+  height: 60px;
+  border: 1px solid gray;
+  border-radius: 10px;
+}
+
+.experience__company p {
+  margin: 0;
+}
+
+.experience__company p:nth-child(1) {
+  font-size: var(--font-body);
+  font-weight: 600;
+}
+
+.experience__company p:nth-child(2) {
+  font-size: var(--font-meta);
+  font-weight: 600;
+  color: gray;
+}
+
+.experience__role {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.experience__role p {
+  margin: 0;
+}
+
+.experience__role p:nth-child(1) {
+  font-size: var(--font-body);
+}
+
+.experience__role p:nth-child(2) {
+  font-size: var(--font-meta);
+  color: gray;
+}
+
+@media (max-width: 1023px) {
+  .experience__role {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 0;
+  }
+}
